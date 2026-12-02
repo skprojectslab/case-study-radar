@@ -1,14 +1,38 @@
 {
   "summary": {
-    "run_at": "2026-11-30T19:13:31.408300+00:00",
+    "run_at": "2026-12-02T02:30:30.825390+00:00",
     "sources": 11,
-    "discovered": 569,
-    "new": 0,
+    "discovered": 570,
+    "new": 1,
     "updated": 0,
     "existing": 569,
     "errors": 0
   },
   "changes": [
+    {
+      "type": "NEW",
+      "market": "Norway",
+      "detected_at": "2026-12-02T02:30:30.825390+00:00",
+      "last_changed_at": "2026-12-02T02:30:30.825390+00:00",
+      "record": {
+        "market": "Norway",
+        "source_id": "norway",
+        "source_domain": "soprasteria.no",
+        "source_url": "https://www.soprasteria.no/prosjekter",
+        "language": "no",
+        "title": "Vår Energi: Setter brukeren i sentrum for tjenestene",
+        "description": "Sammen med Sopra Steria har Vår Energi utviklet en mer standardisert tjenestemodell som plasserer brukerne i sentrum.",
+        "url": "https://www.soprasteria.no/prosjekter/details/var-energi-setter-brukeren-i-sentrum",
+        "canonical_url": "https://www.soprasteria.no/prosjekter/details/var-energi-setter-brukeren-i-sentrum",
+        "categories": [],
+        "published_date": "2026-12-01",
+        "client_name": "Vår Energi",
+        "first_seen": "2026-12-02T02:30:30.825390+00:00",
+        "last_seen": "2026-12-02T02:30:30.825390+00:00",
+        "content_hash": "9336b6c5b7f5c5da29664e1a2d6cda7b9625c483290a30f5637a7fa6440c9cab",
+        "status": "NEW"
+      }
+    },
     {
       "type": "NEW",
       "market": "Germany",
@@ -299,5 +323,5 @@
     }
   ],
   "errors": [],
-  "feed_updated_at": "2026-11-30T19:13:31.408300+00:00"
+  "feed_updated_at": "2026-12-02T02:30:30.825390+00:00"
 }
