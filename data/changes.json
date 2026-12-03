@@ -1,14 +1,38 @@
 {
   "summary": {
-    "run_at": "2026-12-02T02:30:30.825390+00:00",
+    "run_at": "2026-12-03T07:21:52.056364+00:00",
     "sources": 11,
-    "discovered": 570,
+    "discovered": 569,
     "new": 1,
     "updated": 0,
-    "existing": 569,
+    "existing": 568,
     "errors": 0
   },
   "changes": [
+    {
+      "type": "NEW",
+      "market": "Sweden",
+      "detected_at": "2026-12-03T07:21:52.056364+00:00",
+      "last_changed_at": "2026-12-03T07:21:52.056364+00:00",
+      "record": {
+        "market": "Sweden",
+        "source_id": "sweden",
+        "source_domain": "soprasteria.se",
+        "source_url": "https://www.soprasteria.se/kundreferenser/",
+        "language": "sv",
+        "title": "Hailey HR stärker kvalitetsarbetet för nästa fas av tillväxt",
+        "description": "För att stödja nästa tillväxtfas genomförde Hailey HR tillsammans med Sopra Steria en Agile QA Assessment. Resultatet blev en bredare förståelse för hur kvalitet påverkas av både organisation, arbetssätt och produktens komplexitet.",
+        "url": "https://www.soprasteria.se/kundreferenser/hailey-hr-starker-kvalitetsarbetet-for-nasta-fas-av-tillvaxt",
+        "canonical_url": "https://www.soprasteria.se/kundreferenser/hailey-hr-starker-kvalitetsarbetet-for-nasta-fas-av-tillvaxt",
+        "categories": [],
+        "published_date": "",
+        "client_name": "",
+        "first_seen": "2026-12-03T07:21:52.056364+00:00",
+        "last_seen": "2026-12-03T07:21:52.056364+00:00",
+        "content_hash": "717d62fa1a7f9e2726337e025372af4a909bca26938a4fc9f0859b68b9036015",
+        "status": "NEW"
+      }
+    },
     {
       "type": "NEW",
       "market": "Norway",
@@ -323,5 +347,5 @@
     }
   ],
   "errors": [],
-  "feed_updated_at": "2026-12-02T02:30:30.825390+00:00"
+  "feed_updated_at": "2026-12-03T07:21:52.056364+00:00"
 }
