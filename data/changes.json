@@ -1,14 +1,38 @@
 {
   "summary": {
-    "run_at": "2026-12-03T07:21:52.056364+00:00",
+    "run_at": "2026-12-04T14:51:30.666869+00:00",
     "sources": 11,
-    "discovered": 569,
+    "discovered": 42,
     "new": 1,
     "updated": 0,
-    "existing": 568,
-    "errors": 0
+    "existing": 41,
+    "errors": 34
   },
   "changes": [
+    {
+      "type": "NEW",
+      "market": "Sweden",
+      "detected_at": "2026-12-04T14:51:30.666869+00:00",
+      "last_changed_at": "2026-12-04T14:51:30.666869+00:00",
+      "record": {
+        "market": "Sweden",
+        "source_id": "sweden",
+        "source_domain": "soprasteria.se",
+        "source_url": "https://www.soprasteria.se/kundreferenser/",
+        "language": "sv",
+        "title": "Trollhättan Energi skapar riktning för sin digitala transformation",
+        "description": "Sopra Steria tog tillsammans med Trollhättan Energi fram en digital målbild, målarkitektur och transformationsplan för att skapa en tydlig riktning för den långsiktiga digitala utvecklingen.",
+        "url": "https://www.soprasteria.se/kundreferenser/trollhattan-energi-skapar-riktning-for-sin-digitala-transformation",
+        "canonical_url": "https://www.soprasteria.se/kundreferenser/trollhattan-energi-skapar-riktning-for-sin-digitala-transformation",
+        "categories": [],
+        "published_date": "",
+        "client_name": "",
+        "first_seen": "2026-12-04T14:51:30.666869+00:00",
+        "last_seen": "2026-12-04T14:51:30.666869+00:00",
+        "content_hash": "00396541e260b2437205f44dcda668597e4bd810134c3f623c5bc18aff31dff3",
+        "status": "NEW"
+      }
+    },
     {
       "type": "NEW",
       "market": "Sweden",
@@ -346,6 +370,211 @@
       }
     }
   ],
-  "errors": [],
-  "feed_updated_at": "2026-12-03T07:21:52.056364+00:00"
+  "errors": [
+    {
+      "source": "uk",
+      "stage": "listing",
+      "url": "https://www.soprasteria.co.uk/insights/client-success-stories",
+      "error": "HTTPSConnectionPool(host='www.soprasteria.co.uk', port=443): Read timed out. (read timeout=30)"
+    },
+    {
+      "source": "germany",
+      "stage": "detail",
+      "url": "https://www.soprasteria.de/newsroom/success-stories/details/bundesanstalt-fuer-strassenwesen-reduziert-baustellenstaus",
+      "error": "502 Server Error: Bad Gateway for url: https://www.soprasteria.de/newsroom/success-stories/details/bundesanstalt-fuer-strassenwesen-reduziert-baustellenstaus"
+    },
+    {
+      "source": "germany",
+      "stage": "detail",
+      "url": "https://www.soprasteria.de/newsroom/success-stories/details/gelsenwasser-verlagert-einen-teil-des-messdatenmanagements-auf-die-plattform-cpxenergy",
+      "error": "HTTPSConnectionPool(host='www.soprasteria.de', port=443): Read timed out. (read timeout=45)"
+    },
+    {
+      "source": "germany",
+      "stage": "detail",
+      "url": "https://www.soprasteria.de/newsroom/success-stories/details/einsatz-am-limit-herausforderung-fuer-feuerwehren-und-rettungsdienste",
+      "error": "HTTPSConnectionPool(host='www.soprasteria.de', port=443): Read timed out. (read timeout=45)"
+    },
+    {
+      "source": "germany",
+      "stage": "detail",
+      "url": "https://www.soprasteria.de/newsroom/success-stories/details/pbb-deutsche-pfandbriefbank-automatisiert-manuelle-taetigkeiten-mit-hilfe-von-rpa",
+      "error": "HTTPSConnectionPool(host='www.soprasteria.de', port=443): Read timed out. (read timeout=45)"
+    },
+    {
+      "source": "germany",
+      "stage": "detail",
+      "url": "https://www.soprasteria.de/newsroom/success-stories/details/airbus-fuehrt-sap-extended-warehouse-management-ein",
+      "error": "HTTPSConnectionPool(host='www.soprasteria.de', port=443): Read timed out. (read timeout=45)"
+    },
+    {
+      "source": "germany",
+      "stage": "detail",
+      "url": "https://www.soprasteria.de/newsroom/success-stories/details/personalbeschaffungsstrategie-deutsche-bundesbehoerde",
+      "error": "HTTPSConnectionPool(host='www.soprasteria.de', port=443): Read timed out. (read timeout=45)"
+    },
+    {
+      "source": "germany",
+      "stage": "detail",
+      "url": "https://www.soprasteria.de/newsroom/success-stories/details/e-verfahrensakte-saechsische-justiz",
+      "error": "HTTPSConnectionPool(host='www.soprasteria.de', port=443): Read timed out. (read timeout=45)"
+    },
+    {
+      "source": "germany",
+      "stage": "detail",
+      "url": "https://www.soprasteria.de/newsroom/success-stories/details/personalprozessoptimierung-deutsche-landeskirche",
+      "error": "HTTPSConnectionPool(host='www.soprasteria.de', port=443): Read timed out. (read timeout=45)"
+    },
+    {
+      "source": "germany",
+      "stage": "detail",
+      "url": "https://www.soprasteria.de/newsroom/success-stories/details/deutsche-landesbank-kulturveraenderung-durch-change-management",
+      "error": "HTTPSConnectionPool(host='www.soprasteria.de', port=443): Read timed out. (read timeout=45)"
+    },
+    {
+      "source": "germany",
+      "stage": "detail",
+      "url": "https://www.soprasteria.de/newsroom/success-stories/details/organisationsanalyse-bundesamt-für-das-personalmanagement-der-bundeswehr-(bapersbw)",
+      "error": "HTTPSConnectionPool(host='www.soprasteria.de', port=443): Read timed out. (read timeout=45)"
+    },
+    {
+      "source": "germany",
+      "stage": "detail",
+      "url": "https://www.soprasteria.de/newsroom/success-stories/details/airbus-firstflight-of-the-A350-XWB",
+      "error": "HTTPSConnectionPool(host='www.soprasteria.de', port=443): Read timed out. (read timeout=45)"
+    },
+    {
+      "source": "germany",
+      "stage": "detail",
+      "url": "https://www.soprasteria.de/newsroom/success-stories/details/führendes-deutsches-softwarehaus-entwicklung-einer-responsiven-organisation",
+      "error": "HTTPSConnectionPool(host='www.soprasteria.de', port=443): Read timed out. (read timeout=45)"
+    },
+    {
+      "source": "germany",
+      "stage": "detail",
+      "url": "https://www.soprasteria.de/newsroom/success-stories/details/airbus-creating-value-from-it-project-management",
+      "error": "HTTPSConnectionPool(host='www.soprasteria.de', port=443): Read timed out. (read timeout=45)"
+    },
+    {
+      "source": "germany",
+      "stage": "detail",
+      "url": "https://www.soprasteria.de/newsroom/success-stories/details/airbus-onboard-it-systems-with-avionics-simulation-products",
+      "error": "HTTPSConnectionPool(host='www.soprasteria.de', port=443): Read timed out. (read timeout=45)"
+    },
+    {
+      "source": "germany",
+      "stage": "detail",
+      "url": "https://www.soprasteria.de/newsroom/success-stories/details/hessen-mobil",
+      "error": "HTTPSConnectionPool(host='www.soprasteria.de', port=443): Read timed out. (read timeout=45)"
+    },
+    {
+      "source": "germany",
+      "stage": "detail",
+      "url": "https://www.soprasteria.de/newsroom/success-stories/details/berufsgenossenschaft-rohstoffe-und-chemische-industrie",
+      "error": "HTTPSConnectionPool(host='www.soprasteria.de', port=443): Read timed out. (read timeout=45)"
+    },
+    {
+      "source": "germany",
+      "stage": "detail",
+      "url": "https://www.soprasteria.de/newsroom/success-stories/details/gascade-gastransport-english",
+      "error": "HTTPSConnectionPool(host='www.soprasteria.de', port=443): Read timed out. (read timeout=45)"
+    },
+    {
+      "source": "germany",
+      "stage": "detail",
+      "url": "https://www.soprasteria.de/newsroom/success-stories/details/uniper",
+      "error": "HTTPSConnectionPool(host='www.soprasteria.de', port=443): Read timed out. (read timeout=45)"
+    },
+    {
+      "source": "germany",
+      "stage": "detail",
+      "url": "https://www.soprasteria.de/newsroom/success-stories/details/bayernets",
+      "error": "HTTPSConnectionPool(host='www.soprasteria.de', port=443): Read timed out. (read timeout=45)"
+    },
+    {
+      "source": "germany",
+      "stage": "detail",
+      "url": "https://www.soprasteria.de/newsroom/success-stories/details/terranets-bw",
+      "error": "HTTPSConnectionPool(host='www.soprasteria.de', port=443): Read timed out. (read timeout=45)"
+    },
+    {
+      "source": "germany",
+      "stage": "detail",
+      "url": "https://www.soprasteria.de/newsroom/success-stories/details/open-grid-europe",
+      "error": "HTTPSConnectionPool(host='www.soprasteria.de', port=443): Read timed out. (read timeout=45)"
+    },
+    {
+      "source": "belgium",
+      "stage": "listing",
+      "url": "https://www.soprasteria.be/newsroom/success-stories",
+      "error": "HTTPSConnectionPool(host='www.soprasteria.be', port=443): Read timed out. (read timeout=30)"
+    },
+    {
+      "source": "denmark",
+      "stage": "detail",
+      "url": "https://www.soprasteria.dk/hvem-hjalper-vi/details/fra-legacy-applikation-til-fremtidssikret-losning",
+      "error": "HTTPSConnectionPool(host='www.soprasteria.dk', port=443): Read timed out. (read timeout=45)"
+    },
+    {
+      "source": "denmark",
+      "stage": "detail",
+      "url": "https://www.soprasteria.dk/hvem-hjalper-vi/details/digital-transformation-af-B2B-selvbetjening-hos-telia",
+      "error": "HTTPSConnectionPool(host='www.soprasteria.dk', port=443): Read timed out. (read timeout=45)"
+    },
+    {
+      "source": "denmark",
+      "stage": "detail",
+      "url": "https://www.soprasteria.dk/hvem-hjalper-vi/details/statens-vegvesen-bedre-overblik-over-vejprojekter-med-ny-weblosning",
+      "error": "HTTPSConnectionPool(host='www.soprasteria.dk', port=443): Read timed out. (read timeout=45)"
+    },
+    {
+      "source": "denmark",
+      "stage": "detail",
+      "url": "https://www.soprasteria.dk/hvem-hjalper-vi/details/bane-nor-brugervenlig-medarbejderportal-baseret-paa-servicenow",
+      "error": "HTTPSConnectionPool(host='www.soprasteria.dk', port=443): Read timed out. (read timeout=45)"
+    },
+    {
+      "source": "denmark",
+      "stage": "detail",
+      "url": "https://www.soprasteria.dk/hvem-hjalper-vi/details/vipps-og-mobilepay-et-staerkt-samarbejde",
+      "error": "502 Server Error: Bad Gateway for url: https://www.soprasteria.dk/hvem-hjalper-vi/details/vipps-og-mobilepay-et-staerkt-samarbejde"
+    },
+    {
+      "source": "denmark",
+      "stage": "detail",
+      "url": "https://www.soprasteria.dk/hvem-hjalper-vi/details/udvikling-og-implementering-af-abaservice",
+      "error": "HTTPSConnectionPool(host='www.soprasteria.dk', port=443): Read timed out. (read timeout=45)"
+    },
+    {
+      "source": "luxembourg",
+      "stage": "listing",
+      "url": "https://www.soprasteria.lu/newsroom/success-stories",
+      "error": "HTTPSConnectionPool(host='www.soprasteria.lu', port=443): Read timed out. (read timeout=30)"
+    },
+    {
+      "source": "netherlands",
+      "stage": "listing",
+      "url": "https://www.soprasteria.nl/newsroom/success-stories",
+      "error": "HTTPSConnectionPool(host='www.soprasteria.nl', port=443): Read timed out. (read timeout=30)"
+    },
+    {
+      "source": "france",
+      "stage": "listing",
+      "url": "https://www.soprasteria.fr/services/conseil/nos-client-stories",
+      "error": "HTTPSConnectionPool(host='www.soprasteria.fr', port=443): Read timed out. (read timeout=30)"
+    },
+    {
+      "source": "india",
+      "stage": "listing",
+      "url": "https://www.soprasteria.in/insights#clientstories",
+      "error": "HTTPSConnectionPool(host='www.soprasteria.in', port=443): Read timed out. (read timeout=30)"
+    },
+    {
+      "source": "norway",
+      "stage": "listing",
+      "url": "https://www.soprasteria.no/prosjekter",
+      "error": "HTTPSConnectionPool(host='www.soprasteria.no', port=443): Read timed out. (read timeout=30)"
+    }
+  ],
+  "feed_updated_at": "2026-12-04T14:51:30.666869+00:00"
 }

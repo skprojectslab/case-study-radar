@@ -1615,7 +1615,7 @@
     "published_date": "",
     "client_name": "Mit SAP Subscription Billing in die Gewinnzone",
     "first_seen": "2026-09-22T06:32:34.776388+00:00",
-    "last_seen": "2026-12-03T07:21:52.056364+00:00",
+    "last_seen": "2026-12-04T14:51:30.666869+00:00",
     "content_hash": "16df164be7ce053aceebdb0e595d54cb27918c9d6657ee6638b4e5b88837d92a",
     "status": "EXISTING"
   },
@@ -1633,7 +1633,7 @@
     "published_date": "",
     "client_name": "",
     "first_seen": "2026-09-22T06:32:34.776388+00:00",
-    "last_seen": "2026-12-03T07:21:52.056364+00:00",
+    "last_seen": "2026-12-04T14:51:30.666869+00:00",
     "content_hash": "152ee4ec6593cd14f7e9a3e98ab415325928ebfe1ebf535f2f3a6a4f99eb481b",
     "status": "EXISTING"
   },
@@ -1651,7 +1651,7 @@
     "published_date": "",
     "client_name": "",
     "first_seen": "2026-09-22T06:32:34.776388+00:00",
-    "last_seen": "2026-12-03T07:21:52.056364+00:00",
+    "last_seen": "2026-12-04T14:51:30.666869+00:00",
     "content_hash": "558cf3d421ff108ba8daaa3b20ccda28f0a076235945c190e24cf5543a353c98",
     "status": "EXISTING"
   },
@@ -1687,7 +1687,7 @@
     "published_date": "",
     "client_name": "",
     "first_seen": "2026-09-22T06:32:34.776388+00:00",
-    "last_seen": "2026-12-03T07:21:52.056364+00:00",
+    "last_seen": "2026-12-04T14:51:30.666869+00:00",
     "content_hash": "2708880c5996b1e429fdfe525a903479349dea25b1a9383f393823bda9690782",
     "status": "EXISTING"
   },
@@ -1705,7 +1705,7 @@
     "published_date": "",
     "client_name": "MyDigitalCar",
     "first_seen": "2026-09-22T06:32:34.776388+00:00",
-    "last_seen": "2026-12-03T07:21:52.056364+00:00",
+    "last_seen": "2026-12-04T14:51:30.666869+00:00",
     "content_hash": "459dbcb55433a2d118a2ea93c14bded90e0d6d891cb488481e55dc66a82db5a3",
     "status": "EXISTING"
   },
@@ -1723,7 +1723,7 @@
     "published_date": "",
     "client_name": "",
     "first_seen": "2026-09-22T06:32:34.776388+00:00",
-    "last_seen": "2026-12-03T07:21:52.056364+00:00",
+    "last_seen": "2026-12-04T14:51:30.666869+00:00",
     "content_hash": "9922228fa4868c76004c98ea23c807463cc765bc1d40dad2b4f8e13fef609628",
     "status": "EXISTING"
   },
@@ -2065,7 +2065,7 @@
     "published_date": "",
     "client_name": "GASCADE",
     "first_seen": "2026-09-22T06:32:34.776388+00:00",
-    "last_seen": "2026-12-03T07:21:52.056364+00:00",
+    "last_seen": "2026-12-04T14:51:30.666869+00:00",
     "content_hash": "201486d13776184da93374eb91c361f2781055229e06cfd4bf8e384751684fdf",
     "status": "EXISTING"
   },
@@ -2083,7 +2083,7 @@
     "published_date": "",
     "client_name": "",
     "first_seen": "2026-09-22T06:32:34.776388+00:00",
-    "last_seen": "2026-12-03T07:21:52.056364+00:00",
+    "last_seen": "2026-12-04T14:51:30.666869+00:00",
     "content_hash": "cc2f0542b0ef4f453d2252d092d01b6996e6db1b66e64e58546c2db52e441c48",
     "status": "EXISTING"
   },
@@ -3631,7 +3631,7 @@
     "published_date": "",
     "client_name": "",
     "first_seen": "2026-09-22T06:32:34.776388+00:00",
-    "last_seen": "2026-12-03T07:21:52.056364+00:00",
+    "last_seen": "2026-12-04T14:51:30.666869+00:00",
     "content_hash": "6eea9ef6a2cb0cc5fd708bb17c6a15f363e2e78f990431039807bca0f95c07df",
     "status": "EXISTING"
   },
@@ -3649,7 +3649,7 @@
     "published_date": "",
     "client_name": "",
     "first_seen": "2026-09-22T06:32:34.776388+00:00",
-    "last_seen": "2026-12-03T07:21:52.056364+00:00",
+    "last_seen": "2026-12-04T14:51:30.666869+00:00",
     "content_hash": "0dd90c6b7ae72b0ea53e7ecd66d9ea1ea4cf3b75fcaca9a12ded0c90cbf3d771",
     "status": "EXISTING"
   },
@@ -3667,7 +3667,7 @@
     "published_date": "",
     "client_name": "Efficienza, qualità e scalabilità",
     "first_seen": "2026-09-22T06:32:34.776388+00:00",
-    "last_seen": "2026-12-03T07:21:52.056364+00:00",
+    "last_seen": "2026-12-04T14:51:30.666869+00:00",
     "content_hash": "024826b9a68998e9822befb9d950b640d0ab30356896a673bba714f1a013b16a",
     "status": "EXISTING"
   },
@@ -7105,7 +7105,7 @@
     "published_date": "",
     "client_name": "",
     "first_seen": "2026-09-22T06:32:34.776388+00:00",
-    "last_seen": "2026-12-03T07:21:52.056364+00:00",
+    "last_seen": "2026-12-04T14:51:30.666869+00:00",
     "content_hash": "8ec5a65285d25779a000adf9fdc98c09b6e2a7e6c0fe11e1a55cfb24fb766839",
     "status": "EXISTING"
   },
@@ -7123,7 +7123,7 @@
     "published_date": "",
     "client_name": "",
     "first_seen": "2026-09-22T06:32:34.776388+00:00",
-    "last_seen": "2026-12-03T07:21:52.056364+00:00",
+    "last_seen": "2026-12-04T14:51:30.666869+00:00",
     "content_hash": "d28b26af3adc3027f6e01a8a4b46651a351e99058c90bff1fb78c29e524d113a",
     "status": "EXISTING"
   },
@@ -7141,7 +7141,7 @@
     "published_date": "",
     "client_name": "",
     "first_seen": "2026-09-22T06:32:34.776388+00:00",
-    "last_seen": "2026-12-03T07:21:52.056364+00:00",
+    "last_seen": "2026-12-04T14:51:30.666869+00:00",
     "content_hash": "268c9c28d8b8641d0353f8b5816981a251d367187e7b8e0ef5b15136abec108d",
     "status": "EXISTING"
   },
@@ -7159,7 +7159,7 @@
     "published_date": "",
     "client_name": "",
     "first_seen": "2026-09-22T06:32:34.776388+00:00",
-    "last_seen": "2026-12-03T07:21:52.056364+00:00",
+    "last_seen": "2026-12-04T14:51:30.666869+00:00",
     "content_hash": "9da2d299db1d36de5a9ffec5aec8677bb1248846f504da649fdb6fb4b1173595",
     "status": "EXISTING"
   },
@@ -7177,7 +7177,7 @@
     "published_date": "",
     "client_name": "",
     "first_seen": "2026-09-22T06:32:34.776388+00:00",
-    "last_seen": "2026-12-03T07:21:52.056364+00:00",
+    "last_seen": "2026-12-04T14:51:30.666869+00:00",
     "content_hash": "a75995b5dfa6576546ded32f03d82eee0c443d3dc72c6b7a20e55b6b55760839",
     "status": "EXISTING"
   },
@@ -7195,7 +7195,7 @@
     "published_date": "",
     "client_name": "",
     "first_seen": "2026-09-22T06:32:34.776388+00:00",
-    "last_seen": "2026-12-03T07:21:52.056364+00:00",
+    "last_seen": "2026-12-04T14:51:30.666869+00:00",
     "content_hash": "5eb2c13d0a35529108d52e83896c37351feabffbb4c9ac809eadd17d5a25e924",
     "status": "EXISTING"
   },
@@ -7213,7 +7213,7 @@
     "published_date": "",
     "client_name": "",
     "first_seen": "2026-09-22T06:32:34.776388+00:00",
-    "last_seen": "2026-12-03T07:21:52.056364+00:00",
+    "last_seen": "2026-12-04T14:51:30.666869+00:00",
     "content_hash": "ebbba89478796117c5048120622124960d53905e2c8ffddce689699b750a7da7",
     "status": "EXISTING"
   },
@@ -7231,7 +7231,7 @@
     "published_date": "",
     "client_name": "",
     "first_seen": "2026-09-22T06:32:34.776388+00:00",
-    "last_seen": "2026-12-03T07:21:52.056364+00:00",
+    "last_seen": "2026-12-04T14:51:30.666869+00:00",
     "content_hash": "165ad7b0121d4c15fec4f2edc10c2639eaea87db328343d8f3492076d389393d",
     "status": "EXISTING"
   },
@@ -7249,7 +7249,7 @@
     "published_date": "",
     "client_name": "",
     "first_seen": "2026-09-22T06:32:34.776388+00:00",
-    "last_seen": "2026-12-03T07:21:52.056364+00:00",
+    "last_seen": "2026-12-04T14:51:30.666869+00:00",
     "content_hash": "e7f367caf5f94f64ae3d9071405cc9e3b092d8bc3be99ffbc2f6488c2dd3ee11",
     "status": "EXISTING"
   },
@@ -7267,7 +7267,7 @@
     "published_date": "",
     "client_name": "",
     "first_seen": "2026-09-22T06:32:34.776388+00:00",
-    "last_seen": "2026-12-03T07:21:52.056364+00:00",
+    "last_seen": "2026-12-04T14:51:30.666869+00:00",
     "content_hash": "158020d3ad241d7961a7f1b9bc3a4a490ded661493dad85e3b6b8c58a478b3be",
     "status": "EXISTING"
   },
@@ -10453,7 +10453,7 @@
     "published_date": "",
     "client_name": "Banken",
     "first_seen": "2026-10-05T06:49:49.512299+00:00",
-    "last_seen": "2026-12-03T07:21:52.056364+00:00",
+    "last_seen": "2026-12-04T14:51:30.666869+00:00",
     "content_hash": "5499d7a7c3a919393245259c604b471247898b890f2fd7670e9d2bd6c494c51a",
     "status": "EXISTING"
   },
@@ -10939,7 +10939,7 @@
     "published_date": "2025-05-02",
     "client_name": "",
     "first_seen": "2026-10-06T08:52:21.709969+00:00",
-    "last_seen": "2026-12-03T07:21:52.056364+00:00",
+    "last_seen": "2026-12-04T14:51:30.666869+00:00",
     "content_hash": "153bbe88bd95c3a34902c575c177b659ba826870bbe6f8ca052dc18d51e11998",
     "status": "EXISTING"
   },
@@ -10957,7 +10957,7 @@
     "published_date": "2025-04-23",
     "client_name": "",
     "first_seen": "2026-10-06T08:52:21.709969+00:00",
-    "last_seen": "2026-12-03T07:21:52.056364+00:00",
+    "last_seen": "2026-12-04T14:51:30.666869+00:00",
     "content_hash": "f78227d14b14ffef6fc4053443a7bfeb3d6988e355d8ded20d4636cd6bff0561",
     "status": "EXISTING"
   },
@@ -10975,7 +10975,7 @@
     "published_date": "2024-09-01",
     "client_name": "",
     "first_seen": "2026-10-06T08:52:21.709969+00:00",
-    "last_seen": "2026-12-03T07:21:52.056364+00:00",
+    "last_seen": "2026-12-04T14:51:30.666869+00:00",
     "content_hash": "1efae3a36ebdc5bcad5ba02ddeaeede145b5ba3f49fe6d03409db4962f2f3c2c",
     "status": "EXISTING"
   },
@@ -10993,7 +10993,7 @@
     "published_date": "2024-05-07",
     "client_name": "",
     "first_seen": "2026-10-06T08:52:21.709969+00:00",
-    "last_seen": "2026-12-03T07:21:52.056364+00:00",
+    "last_seen": "2026-12-04T14:51:30.666869+00:00",
     "content_hash": "c7a8ee2fc4ab0a0022b00fda68e7fa3fd7c9be00ef752fd9f1c36ee24f052e52",
     "status": "EXISTING"
   },
@@ -11083,7 +11083,7 @@
     "published_date": "2025-02-24",
     "client_name": "",
     "first_seen": "2026-10-06T08:52:21.709969+00:00",
-    "last_seen": "2026-12-03T07:21:52.056364+00:00",
+    "last_seen": "2026-12-04T14:51:30.666869+00:00",
     "content_hash": "6544469c5fe10535e01c54bce4ff695b51f3163c85012f6a9f4a69cf10842cc4",
     "status": "EXISTING"
   },
@@ -11101,7 +11101,7 @@
     "published_date": "2024-12-16",
     "client_name": "",
     "first_seen": "2026-10-06T08:52:21.709969+00:00",
-    "last_seen": "2026-12-03T07:21:52.056364+00:00",
+    "last_seen": "2026-12-04T14:51:30.666869+00:00",
     "content_hash": "3d31bb19d878cc9a583680ed6609713010e4f7b7ffd1f81704f312578b483c81",
     "status": "EXISTING"
   },
@@ -11119,7 +11119,7 @@
     "published_date": "2023-09-26",
     "client_name": "Statens Vejvæsen",
     "first_seen": "2026-10-06T08:52:21.709969+00:00",
-    "last_seen": "2026-12-03T07:21:52.056364+00:00",
+    "last_seen": "2026-12-04T14:51:30.666869+00:00",
     "content_hash": "c056e59ebb637db56c47b74b17dba6467a643057daaf5b727ede096ae0fc4621",
     "status": "EXISTING"
   },
@@ -11137,7 +11137,7 @@
     "published_date": "2024-09-09",
     "client_name": "Telenor",
     "first_seen": "2026-10-06T08:52:21.709969+00:00",
-    "last_seen": "2026-12-03T07:21:52.056364+00:00",
+    "last_seen": "2026-12-04T14:51:30.666869+00:00",
     "content_hash": "b984228dbe8a0d8c51907227c4f2e601824d1dcca4b72c0ac0f0eb8e973f2f5f",
     "status": "EXISTING"
   },
@@ -11155,7 +11155,7 @@
     "published_date": "2022-09-21",
     "client_name": "REMA 1000's digitale løsning",
     "first_seen": "2026-10-06T08:52:21.709969+00:00",
-    "last_seen": "2026-12-03T07:21:52.056364+00:00",
+    "last_seen": "2026-12-04T14:51:30.666869+00:00",
     "content_hash": "d27d4df0bbe6cdea347580667cf69dc88dc5eb0161bdaca1dd19ce08838d353b",
     "status": "EXISTING"
   },
@@ -11173,7 +11173,7 @@
     "published_date": "2021-11-22",
     "client_name": "Thorshavn Kommune",
     "first_seen": "2026-10-06T08:52:21.709969+00:00",
-    "last_seen": "2026-12-03T07:21:52.056364+00:00",
+    "last_seen": "2026-12-04T14:51:30.666869+00:00",
     "content_hash": "d362956ada58aa8a6f8e600b96a828b5330260b4f0647bd4bb569871edd84696",
     "status": "EXISTING"
   },
@@ -11191,7 +11191,7 @@
     "published_date": "2021-09-13",
     "client_name": "REMA 1000",
     "first_seen": "2026-10-06T08:52:21.709969+00:00",
-    "last_seen": "2026-12-03T07:21:52.056364+00:00",
+    "last_seen": "2026-12-04T14:51:30.666869+00:00",
     "content_hash": "f71ee3435eeb807a3b2e8e5347f5f9ce0bbfc4802c8060638d5c2075670af0ea",
     "status": "EXISTING"
   },
@@ -11227,7 +11227,7 @@
     "published_date": "2023-03-26",
     "client_name": "",
     "first_seen": "2026-10-06T08:52:21.709969+00:00",
-    "last_seen": "2026-12-03T07:21:52.056364+00:00",
+    "last_seen": "2026-12-04T14:51:30.666869+00:00",
     "content_hash": "80be98918081e377c71e20d1036e4b59db23a07812dd8c5f40baaba5f5032755",
     "status": "EXISTING"
   },
@@ -11245,7 +11245,7 @@
     "published_date": "2020-11-16",
     "client_name": "Trade Point",
     "first_seen": "2026-10-06T08:52:21.709969+00:00",
-    "last_seen": "2026-12-03T07:21:52.056364+00:00",
+    "last_seen": "2026-12-04T14:51:30.666869+00:00",
     "content_hash": "df324da211e6583dd2086d048afb92d5c56c78113e9141826559562e31915aea",
     "status": "EXISTING"
   },
@@ -11263,7 +11263,7 @@
     "published_date": "2023-04-17",
     "client_name": "Stokke",
     "first_seen": "2026-10-06T08:52:21.709969+00:00",
-    "last_seen": "2026-12-03T07:21:52.056364+00:00",
+    "last_seen": "2026-12-04T14:51:30.666869+00:00",
     "content_hash": "675f30db71c14dc7df7b1d168ece45866b72e3681bc3efdfc9b90822de1255b0",
     "status": "EXISTING"
   },
@@ -11299,7 +11299,7 @@
     "published_date": "",
     "client_name": "",
     "first_seen": "2026-10-12T15:26:39.341416+00:00",
-    "last_seen": "2026-12-03T07:21:52.056364+00:00",
+    "last_seen": "2026-12-04T14:51:30.666869+00:00",
     "content_hash": "2bb9e0224800f435e7d335b2b7ca6accbee28f6f84ec386a8f49539ff098d7dd",
     "status": "EXISTING"
   },
@@ -11317,7 +11317,7 @@
     "published_date": "",
     "client_name": "",
     "first_seen": "2026-10-15T11:30:08.742719+00:00",
-    "last_seen": "2026-12-03T07:21:52.056364+00:00",
+    "last_seen": "2026-12-04T14:51:30.666869+00:00",
     "content_hash": "eb0946ae3f738b2b352577611fc783897132ab9fcfdb3920552c3539dba72541",
     "status": "EXISTING"
   },
@@ -11461,7 +11461,7 @@
     "published_date": "",
     "client_name": "Conversational Analytics",
     "first_seen": "2026-10-28T12:55:20.133163+00:00",
-    "last_seen": "2026-12-03T07:21:52.056364+00:00",
+    "last_seen": "2026-12-04T14:51:30.666869+00:00",
     "content_hash": "77cc862d1b0bf6f40fe031c3633f65709c74c69b3a0ac2f06e057c4764f43b0b",
     "status": "EXISTING"
   },
@@ -11551,7 +11551,7 @@
     "published_date": "",
     "client_name": "",
     "first_seen": "2026-11-24T17:45:31.696381+00:00",
-    "last_seen": "2026-12-03T07:21:52.056364+00:00",
+    "last_seen": "2026-12-04T14:51:30.666869+00:00",
     "content_hash": "1217f8a600fbfc02ed117a8f9b99ca36d6bb3cb341a0eac0906644d79379518a",
     "status": "EXISTING"
   },
@@ -11587,8 +11587,26 @@
     "published_date": "",
     "client_name": "",
     "first_seen": "2026-12-03T07:21:52.056364+00:00",
-    "last_seen": "2026-12-03T07:21:52.056364+00:00",
+    "last_seen": "2026-12-04T14:51:30.666869+00:00",
     "content_hash": "717d62fa1a7f9e2726337e025372af4a909bca26938a4fc9f0859b68b9036015",
+    "status": "EXISTING"
+  },
+  "https://www.soprasteria.se/kundreferenser/trollhattan-energi-skapar-riktning-for-sin-digitala-transformation": {
+    "market": "Sweden",
+    "source_id": "sweden",
+    "source_domain": "soprasteria.se",
+    "source_url": "https://www.soprasteria.se/kundreferenser/",
+    "language": "sv",
+    "title": "Trollhättan Energi skapar riktning för sin digitala transformation",
+    "description": "Sopra Steria tog tillsammans med Trollhättan Energi fram en digital målbild, målarkitektur och transformationsplan för att skapa en tydlig riktning för den långsiktiga digitala utvecklingen.",
+    "url": "https://www.soprasteria.se/kundreferenser/trollhattan-energi-skapar-riktning-for-sin-digitala-transformation",
+    "canonical_url": "https://www.soprasteria.se/kundreferenser/trollhattan-energi-skapar-riktning-for-sin-digitala-transformation",
+    "categories": [],
+    "published_date": "",
+    "client_name": "",
+    "first_seen": "2026-12-04T14:51:30.666869+00:00",
+    "last_seen": "2026-12-04T14:51:30.666869+00:00",
+    "content_hash": "00396541e260b2437205f44dcda668597e4bd810134c3f623c5bc18aff31dff3",
     "status": "NEW"
   }
 }
