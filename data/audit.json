@@ -1,26 +1,38 @@
 {
-  "run_at": "2026-12-04T14:51:30.666869+00:00",
+  "run_at": "2026-12-05T15:38:31.158090+00:00",
   "summary": {
-    "run_at": "2026-12-04T14:51:30.666869+00:00",
+    "run_at": "2026-12-05T15:38:31.158090+00:00",
     "sources": 11,
-    "discovered": 42,
-    "new": 1,
+    "discovered": 570,
+    "new": 0,
     "updated": 0,
-    "existing": 41,
-    "errors": 34
+    "existing": 570,
+    "errors": 0
   },
   "by_market": {
-    "Germany": {
-      "records": 10,
+    "UK": {
+      "records": 91,
       "new": 0,
       "updated": 0,
-      "existing": 10
+      "existing": 91
+    },
+    "Germany": {
+      "records": 31,
+      "new": 0,
+      "updated": 0,
+      "existing": 31
+    },
+    "Belgium": {
+      "records": 75,
+      "new": 0,
+      "updated": 0,
+      "existing": 75
     },
     "Denmark": {
-      "records": 14,
+      "records": 20,
       "new": 0,
       "updated": 0,
-      "existing": 14
+      "existing": 20
     },
     "Italy": {
       "records": 5,
@@ -28,11 +40,41 @@
       "updated": 0,
       "existing": 5
     },
+    "Luxembourg": {
+      "records": 75,
+      "new": 0,
+      "updated": 0,
+      "existing": 75
+    },
+    "Netherlands": {
+      "records": 58,
+      "new": 0,
+      "updated": 0,
+      "existing": 58
+    },
+    "France": {
+      "records": 35,
+      "new": 0,
+      "updated": 0,
+      "existing": 35
+    },
     "Sweden": {
       "records": 13,
-      "new": 1,
+      "new": 0,
       "updated": 0,
-      "existing": 12
+      "existing": 13
+    },
+    "India": {
+      "records": 3,
+      "new": 0,
+      "updated": 0,
+      "existing": 3
+    },
+    "Norway": {
+      "records": 164,
+      "new": 0,
+      "updated": 0,
+      "existing": 164
     }
   }
 }
