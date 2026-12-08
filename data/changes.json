@@ -1,14 +1,38 @@
 {
   "summary": {
-    "run_at": "2026-12-07T19:34:22.232899+00:00",
+    "run_at": "2026-12-08T18:27:18.601653+00:00",
     "sources": 11,
-    "discovered": 570,
-    "new": 0,
+    "discovered": 571,
+    "new": 1,
     "updated": 0,
     "existing": 570,
     "errors": 0
   },
   "changes": [
+    {
+      "type": "NEW",
+      "market": "Norway",
+      "detected_at": "2026-12-08T18:27:18.601653+00:00",
+      "last_changed_at": "2026-12-08T18:27:18.601653+00:00",
+      "record": {
+        "market": "Norway",
+        "source_id": "norway",
+        "source_domain": "soprasteria.no",
+        "source_url": "https://www.soprasteria.no/prosjekter",
+        "language": "no",
+        "title": "Mestergruppen bygger videre på KI-erfaringene",
+        "description": "Mestergruppen har allerede gjort seg gode erfaringer med kunstig intelligens. Nå tar de i bruk Claude Enterprise innenfor trygge rammer.",
+        "url": "https://www.soprasteria.no/prosjekter/details/mestergruppen-bygger-videre-pa-ki-erfaringene",
+        "canonical_url": "https://www.soprasteria.no/prosjekter/details/mestergruppen-bygger-videre-pa-ki-erfaringene",
+        "categories": [],
+        "published_date": "2026-11-26",
+        "client_name": "",
+        "first_seen": "2026-12-08T18:27:18.601653+00:00",
+        "last_seen": "2026-12-08T18:27:18.601653+00:00",
+        "content_hash": "9c0211df4b9aa3d2bd0065b6dd752b4651c520e852a346f48938244e310a9f84",
+        "status": "NEW"
+      }
+    },
     {
       "type": "NEW",
       "market": "Sweden",
@@ -371,5 +395,5 @@
     }
   ],
   "errors": [],
-  "feed_updated_at": "2026-12-07T19:34:22.232899+00:00"
+  "feed_updated_at": "2026-12-08T18:27:18.601653+00:00"
 }

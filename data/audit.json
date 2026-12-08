@@ -1,10 +1,10 @@
 {
-  "run_at": "2026-12-07T19:34:22.232899+00:00",
+  "run_at": "2026-12-08T18:27:18.601653+00:00",
   "summary": {
-    "run_at": "2026-12-07T19:34:22.232899+00:00",
+    "run_at": "2026-12-08T18:27:18.601653+00:00",
     "sources": 11,
-    "discovered": 570,
-    "new": 0,
+    "discovered": 571,
+    "new": 1,
     "updated": 0,
     "existing": 570,
     "errors": 0
@@ -71,8 +71,8 @@
       "existing": 3
     },
     "Norway": {
-      "records": 164,
-      "new": 0,
+      "records": 165,
+      "new": 1,
       "updated": 0,
       "existing": 164
     }
