@@ -1,11 +1,11 @@
 {
   "summary": {
-    "run_at": "2026-12-20T12:17:27.954310+00:00",
+    "run_at": "2026-12-21T15:22:39.711794+00:00",
     "sources": 11,
-    "discovered": 571,
+    "discovered": 570,
     "new": 0,
     "updated": 0,
-    "existing": 571,
+    "existing": 570,
     "errors": 0
   },
   "changes": [
@@ -395,5 +395,5 @@
     }
   ],
   "errors": [],
-  "feed_updated_at": "2026-12-20T12:17:27.954310+00:00"
+  "feed_updated_at": "2026-12-21T15:22:39.711794+00:00"
 }
